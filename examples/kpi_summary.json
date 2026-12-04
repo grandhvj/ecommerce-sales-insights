@@ -1,0 +1,260 @@
+{
+  "kpi_summary": {
+    "orders": 4561,
+    "buying_customers": 2389,
+    "total_revenue": 466396.71,
+    "avg_order_value": 102.26,
+    "units_sold": 5796,
+    "avg_discount_pct": 5.0
+  },
+  "monthly_trends": [
+    {
+      "month": "2025-01",
+      "orders": 285,
+      "revenue": 31696.4,
+      "avg_order_value": 111.22
+    },
+    {
+      "month": "2025-02",
+      "orders": 305,
+      "revenue": 29712.1,
+      "avg_order_value": 97.42
+    },
+    {
+      "month": "2025-03",
+      "orders": 331,
+      "revenue": 34368.38,
+      "avg_order_value": 103.83
+    },
+    {
+      "month": "2025-04",
+      "orders": 340,
+      "revenue": 34539.81,
+      "avg_order_value": 101.59
+    },
+    {
+      "month": "2025-05",
+      "orders": 355,
+      "revenue": 36076.61,
+      "avg_order_value": 101.62
+    },
+    {
+      "month": "2025-06",
+      "orders": 385,
+      "revenue": 42402.44,
+      "avg_order_value": 110.14
+    },
+    {
+      "month": "2025-07",
+      "orders": 363,
+      "revenue": 37485.83,
+      "avg_order_value": 103.27
+    },
+    {
+      "month": "2025-08",
+      "orders": 367,
+      "revenue": 35453.16,
+      "avg_order_value": 96.6
+    },
+    {
+      "month": "2025-09",
+      "orders": 382,
+      "revenue": 37126.25,
+      "avg_order_value": 97.19
+    },
+    {
+      "month": "2025-10",
+      "orders": 411,
+      "revenue": 39512.15,
+      "avg_order_value": 96.14
+    },
+    {
+      "month": "2025-11",
+      "orders": 495,
+      "revenue": 51497.16,
+      "avg_order_value": 104.03
+    },
+    {
+      "month": "2025-12",
+      "orders": 542,
+      "revenue": 56526.42,
+      "avg_order_value": 104.29
+    }
+  ],
+  "top_products": [
+    {
+      "product_name": "Wireless Earbuds",
+      "category": "Electronics",
+      "orders": 173,
+      "units": 226,
+      "revenue": 61642.83
+    },
+    {
+      "product_name": "LED Desk Lamp",
+      "category": "Electronics",
+      "orders": 224,
+      "units": 291,
+      "revenue": 55393.74
+    },
+    {
+      "product_name": "Webcam",
+      "category": "Electronics",
+      "orders": 207,
+      "units": 261,
+      "revenue": 49648.14
+    },
+    {
+      "product_name": "HDMI Cable",
+      "category": "Electronics",
+      "orders": 242,
+      "units": 306,
+      "revenue": 34879.66
+    },
+    {
+      "product_name": "USB-C Hub",
+      "category": "Electronics",
+      "orders": 98,
+      "units": 129,
+      "revenue": 21550.8
+    },
+    {
+      "product_name": "Foam Roller",
+      "category": "Fitness",
+      "orders": 87,
+      "units": 114,
+      "revenue": 16798.23
+    },
+    {
+      "product_name": "Ankle Weights",
+      "category": "Fitness",
+      "orders": 112,
+      "units": 139,
+      "revenue": 14203.06
+    },
+    {
+      "product_name": "Mechanical Keyboard",
+      "category": "Electronics",
+      "orders": 41,
+      "units": 57,
+      "revenue": 11502.19
+    },
+    {
+      "product_name": "Phone Stand",
+      "category": "Electronics",
+      "orders": 31,
+      "units": 40,
+      "revenue": 10748.12
+    },
+    {
+      "product_name": "Massage Gun",
+      "category": "Fitness",
+      "orders": 87,
+      "units": 116,
+      "revenue": 10314.44
+    }
+  ],
+  "category_performance": [
+    {
+      "category": "Electronics",
+      "orders": 1064,
+      "revenue": 254788.41,
+      "revenue_share_pct": 54.6,
+      "avg_order_value": 239.46
+    },
+    {
+      "category": "Apparel",
+      "orders": 876,
+      "revenue": 64528.72,
+      "revenue_share_pct": 13.8,
+      "avg_order_value": 73.66
+    },
+    {
+      "category": "Fitness",
+      "orders": 557,
+      "revenue": 62716.22,
+      "revenue_share_pct": 13.4,
+      "avg_order_value": 112.6
+    },
+    {
+      "category": "Home & Kitchen",
+      "orders": 740,
+      "revenue": 48978.04,
+      "revenue_share_pct": 10.5,
+      "avg_order_value": 66.19
+    },
+    {
+      "category": "Beauty",
+      "orders": 870,
+      "revenue": 21003.4,
+      "revenue_share_pct": 4.5,
+      "avg_order_value": 24.14
+    },
+    {
+      "category": "Books",
+      "orders": 454,
+      "revenue": 14381.92,
+      "revenue_share_pct": 3.1,
+      "avg_order_value": 31.68
+    }
+  ],
+  "repeat_customer_rate": 0.4437,
+  "repeat_buyers": 1060,
+  "total_customers": 4000,
+  "peak_month": {
+    "month": "2025-12",
+    "orders": 542,
+    "revenue": 56526.42,
+    "avg_order_value": 104.29
+  },
+  "slowest_month": {
+    "month": "2025-02",
+    "orders": 305,
+    "revenue": 29712.1,
+    "avg_order_value": 97.42
+  },
+  "q4_revenue_share": 0.3163,
+  "segments": [
+    {
+      "tier": "Champions",
+      "customers": 153,
+      "revenue": 103222.05,
+      "revenue_share_pct": 22.1,
+      "avg_monetary": 674.65
+    },
+    {
+      "tier": "Loyal",
+      "customers": 341,
+      "revenue": 110934.5,
+      "revenue_share_pct": 23.8,
+      "avg_monetary": 325.32
+    },
+    {
+      "tier": "Promising",
+      "customers": 399,
+      "revenue": 87287.81,
+      "revenue_share_pct": 18.7,
+      "avg_monetary": 218.77
+    },
+    {
+      "tier": "At Risk",
+      "customers": 167,
+      "revenue": 34891.32,
+      "revenue_share_pct": 7.5,
+      "avg_monetary": 208.93
+    },
+    {
+      "tier": "One-time",
+      "customers": 963,
+      "revenue": 90208.01,
+      "revenue_share_pct": 19.3,
+      "avg_monetary": 93.67
+    },
+    {
+      "tier": "Lost",
+      "customers": 366,
+      "revenue": 39853.02,
+      "revenue_share_pct": 8.5,
+      "avg_monetary": 108.89
+    }
+  ]
+}
