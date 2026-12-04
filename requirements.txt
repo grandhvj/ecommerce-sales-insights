@@ -1,0 +1,4 @@
+# Core analysis runs on the Python 3.11+ standard library only
+# (sqlite3, csv, json, random). matplotlib is used for the charts when
+# available; without it the chart module falls back to pure-Python SVG.
+matplotlib>=3.6
